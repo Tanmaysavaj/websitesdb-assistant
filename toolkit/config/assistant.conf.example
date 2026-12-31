@@ -1,0 +1,21 @@
+# Example for config/assistant.conf. Copy it to config/assistant.conf, then check the values.
+# .gitignore excludes config/*.conf, so your copy stays on your machine. Never put credentials in it.
+# Read by tools/assistant/*.sh and by the agents. Details: docs/administration/configuration.md
+#
+# Format: key=value on one line, with no spaces around "=" and no comment after the value.
+# Lines starting with # are comments. Only a leading "~/" is expanded (to $HOME);
+# $HOME, ${HOME}, ~user and a bare ~ are read literally.
+#
+# Jira project keys the assistant accepts, comma-separated ([A-Z][A-Z0-9]*).
+ticket_project_keys=OWD
+# manual: you save tickets/<KEY>/ticket.md yourself, or paste the ticket for the Analyst.
+# Keep manual. rovo-mcp is used only with jira_site and a class A approval record that a human
+# has set to status: verified; otherwise the tools fall back to manual.
+ticket_source=manual
+# Root of the ticket working folders, outside every application repository. This is the clone's
+# tickets/ folder, which websitesdb-assistant.code-workspace opens. Change it if you cloned elsewhere.
+tickets_dir=~/websitesdb-assistant/tickets
+# Jira intake. Leave both lines commented unless you follow "Enabling Jira intake" in
+# docs/administration/configuration.md. A relative rovo_mcp_approval path is under the toolkit folder.
+# rovo_mcp_approval=docs/engineering/decisions/jira-rovo-ticket-source.md
+# jira_site=<name>.atlassian.net

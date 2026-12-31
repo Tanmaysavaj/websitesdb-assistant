@@ -1,0 +1,15 @@
+# Example for config/repos.conf. Copy it to config/repos.conf, then check the paths of your clones.
+# .gitignore excludes config/*.conf, so your copy stays on your machine.
+# Read by tools/knowledge/lib.sh, and so by every script that touches a repository, and by the agents.
+#
+# Format: key=path on one line, with no spaces around "=" and nothing after the path, not even
+# a space or a comment. Lines starting with # are comments. Only a leading "~/" is expanded
+# (to $HOME); $HOME, ${HOME}, ~user and a bare ~ are read literally. Use LF line endings:
+# a carriage return at the end of a path makes the repository unreadable to the scripts.
+# websitesdb-testing and volumes/ locations are refused. Set all three keys.
+#
+# These are the ../websitesdb-infra folders that websitesdb-assistant.code-workspace opens for a
+# clone at ~/websitesdb-assistant. If your clones are elsewhere, change them here and in that file.
+api=~/websitesdb-infra/websitesdb-api
+frontend=~/websitesdb-infra/websitesdb-frontend
+infra=~/websitesdb-infra
