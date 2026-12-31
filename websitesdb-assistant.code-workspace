@@ -1,0 +1,34 @@
+{
+  // WebsitesDB Jira-driven assistant (personal prototype). Toolkit, tickets and references live in
+  // ~/websitesdb-work; the three repositories are separate roots and are only read unless G4 authorizes changes.
+  "folders": [
+    { "name": "toolkit", "path": "toolkit" },
+    { "name": "tickets", "path": "tickets" },
+    { "name": "reference", "path": "reference" },
+    { "name": "websitesdb-api", "path": "../websitesdb-infra/websitesdb-api" },
+    { "name": "websitesdb-frontend", "path": "../websitesdb-infra/websitesdb-frontend" },
+    { "name": "websitesdb-infra", "path": "../websitesdb-infra" }
+  ],
+  "settings": {
+    // Inside the infra root, hide the nested repositories (they are their own roots) and the excluded testing repository.
+    "files.exclude": {
+      "websitesdb-api": true,
+      "websitesdb-frontend": true,
+      "websitesdb-testing": true
+    },
+    "search.exclude": {
+      "volumes/**": true,
+      "websitesdb-testing/**": true,
+      "**/.env*": true,
+      "**/*.pem": true,
+      "**/*.key": true,
+      "**/*.crt": true,
+      "**/*.pfx": true,
+      "**/*.log": true
+    },
+    "files.watcherExclude": {
+      "volumes/**": true,
+      "websitesdb-testing/**": true
+    }
+  }
+}

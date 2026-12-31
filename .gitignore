@@ -1,0 +1,31 @@
+# Local configuration
+toolkit/config/*.conf
+
+# Jira ticket data
+tickets/*
+!tickets/README.md
+
+# Temporary validation and demo artifacts
+toolkit/demo-runs/
+toolkit/pv-scratch/
+
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Local files
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+
+# Generated distribution archive
+toolkit/toolkit.zip
+
+# ZIP archives and generated packages
+*.zip
