@@ -1,0 +1,20 @@
+{
+  "version": "1.4.7",
+  "integration_state_schema": 1,
+  "installed_integrations": [
+    "copilot"
+  ],
+  "integration_settings": {
+    "copilot": {
+      "script": "sh",
+      "raw_options": "--no-model-invocation --events false",
+      "parsed_options": {
+        "no_model_invocation": true,
+        "events": "false"
+      },
+      "invoke_separator": "-"
+    }
+  },
+  "integration": "copilot",
+  "default_integration": "copilot"
+}
